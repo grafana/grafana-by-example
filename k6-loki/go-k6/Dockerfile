@@ -1,4 +1,4 @@
-FROM golang:latest
+FROM golang:latest@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5
 
 ENV HOME_DIR="/home/test"
 RUN mkdir ${HOME_DIR}
