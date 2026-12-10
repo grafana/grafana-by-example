@@ -1,4 +1,4 @@
-FROM python:3.9
+FROM python:3.13@sha256:80f8a540be36b8fb1251fea043e42ce01539c45232e5d7b032d79f9b0dcb3efc
 
 RUN pip3 install requests
 
