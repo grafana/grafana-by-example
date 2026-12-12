@@ -8,7 +8,7 @@ services:
   # Grafana for exploring and visualizing data
   grafana-server:
     #image: grafana/grafana:latest
-    image: grafana/grafana-enterprise:latest
+    image: grafana/grafana-enterprise:latest@sha256:a57df624913e2ac2895b5dc7106064a17f3641a4dd410941e3696000a6583f9e
     #image: grafana/grafana:9.0.6-ubuntu
     #image: grafana/grafana:8.2.1
     #image: grafana/grafana:8.5.6
@@ -23,7 +23,7 @@ services:
 
   # Grafana Metrics
   mimir:
-    image: grafana/mimir:latest
+    image: grafana/mimir:latest@sha256:f040b3af6573f8f84403888ff121b45f0d981369622a5f93740d157367346fa6
     depends_on:
       - grafana-server
     volumes:
@@ -48,7 +48,7 @@ services:
   # Grafana Agent
   # https://grafana.com/docs/agent/latest/
   grafana-agent:
-    image: grafana/agent:latest
+    image: grafana/agent:latest@sha256:473928c1cace5a23fdb1c187dba4ec0fe733d4627ae65383861a7beb997db88c
     ports:
       - "12347:12345"
       - "12348:12348"

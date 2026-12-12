@@ -17,7 +17,7 @@ services:
     command: [ "python3", "metrics-generator.py", "simplemetric1", "3600", "15" ]
 
   grafana-alloy:
-    image: grafana/alloy:latest
+    image: grafana/alloy:latest@sha256:74a1164f67d9ca7aa08e2d83cbe757bfcc1347376f89b90ac41ab1b668881ee9
     container_name: grafana-alloy
     ports:
       - 12345:12345 # Alloy Controller
