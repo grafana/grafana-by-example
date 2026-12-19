@@ -19,7 +19,7 @@ services:
   #   ]
 
   grafana-alloy:
-    image: grafana/alloy:latest
+    image: grafana/alloy:latest@sha256:b209f37fad4426ba7ce4bc9911a5b4db3d369502543558845c7d3699fd48fb74
     ports:
       - "12347:12345"
       - "12348:12348"
@@ -36,7 +36,7 @@ services:
   # vsphere Simulator  
   # docker run --rm -d -p 443:443/tcp nimmis/vcsim:latest
   vcsimulator:
-    image: nimmis/vcsim:latest
+    image: nimmis/vcsim:latest@sha256:99c2b330ab4f18c1b7816a6ce34b25f4738cd598c2dd4745d3f742be731bd3ed
     hostname: vcsimulator
     restart: always
     ports:
