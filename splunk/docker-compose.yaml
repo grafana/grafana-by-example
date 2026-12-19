@@ -6,7 +6,7 @@ services:
 
   # Grafana Enterprise
   grafana-server:
-    image: grafana/grafana-enterprise
+    image: grafana/grafana-enterprise@sha256:a57df624913e2ac2895b5dc7106064a17f3641a4dd410941e3696000a6583f9e
     container_name: grafana-server
     environment:
       - GF_INSTALL_PLUGINS=grafana-splunk-datasource
@@ -19,7 +19,7 @@ services:
 
    # Splunk Enterprise
   splunk-enterprise:
-    image: splunk/splunk:latest
+    image: splunk/splunk:latest@sha256:45c8805dc17fbd910665cb99c804d2dedc95c644e72196190bb9f6a614809f25
     container_name: splunk-enterprise
     environment:
       - SPLUNK_START_ARGS=--accept-license
